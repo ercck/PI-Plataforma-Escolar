@@ -3,6 +3,7 @@ import pool from "../config/database.js";
 
 const router = express.Router();
 
+// TABELA presencas
 // GET /presencas?turmaId=1&data=2026-03-05
 router.get("/", async (req, res) => {
   try {

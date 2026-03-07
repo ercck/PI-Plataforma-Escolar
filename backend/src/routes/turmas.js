@@ -4,7 +4,7 @@ import authMiddleware from "../middlewares/authMiddleware.js";
 
 const router = express.Router();
 
-// LISTAR TURMAS
+// LISTAR TURMAS - TABELA turmas
 router.get("/", authMiddleware, async (req, res) => {
   try {
     const result = await pool.query(

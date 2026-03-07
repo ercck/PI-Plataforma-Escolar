@@ -4,7 +4,7 @@ import authMiddleware from "../middlewares/authMiddleware.js";
 
 const router = express.Router();
 
-// ✅ LISTAR alunos de uma turma
+// ✅ LISTAR alunos de uma turma - TABELA alunos
 router.get("/turma/:turmaId", authMiddleware, async (req, res) => {
   try {
     const { turmaId } = req.params;

@@ -6,7 +6,7 @@ import pool from "../config/database.js";
 
 const router = express.Router();
 
-
+// TABELA users
 console.log("Auth routes carregadas");
 
 router.post("/login", async (req, res) => {

@@ -5,7 +5,7 @@ const router = express.Router();
 
 /**
  * GET /aulas?turmaId=2&inicio=2026-03-01&fim=2026-03-31
- * Lista aulas da turma no período
+ * Lista aulas da turma no período - TABELA aulas
  */
 router.get("/", async (req, res) => {
   try {
